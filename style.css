@@ -133,7 +133,16 @@ hr {
 /* ---------- Applied while the PDF is being made ---------- */
 .pdf-mode .page {
   box-shadow: none;
-  margin: 0;
+  margin: 0 !important;
+  height: 1120px;
+}
+
+.pdf-mode .page-1 {
+  page-break-after: always;
+}
+
+.pdf-mode .page-2 {
+  page-break-after: avoid;
 }
 
 .pdf-mode [contenteditable="true"]:hover,
@@ -144,5 +153,3 @@ hr {
 .pdf-mode .remove-cell {
   display: none;
 }
-
-/* need a fix here */

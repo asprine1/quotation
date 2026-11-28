@@ -110,7 +110,7 @@ function savePdf() {
     image: { type: 'jpeg', quality: 0.98 },
     html2canvas: { scale: 2, useCORS: true, scrollY: 0 },
     jsPDF: { unit: 'px', format: [794, 1122], orientation: 'portrait', hotfixes: ['px_scaling'] },
-    pagebreak: { mode: ['css'], after: '.page-1' }
+    pagebreak: { mode: ['css'] }
   };
 
   return html2pdf().set(opt).from(element).save().then(function () {
