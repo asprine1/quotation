@@ -1,9 +1,15 @@
 // ---------- Default service rows (from your sample quotation) -----------
 const defaultRows = [
-  { desc: 'Lateral pipe', freq: 'Weekly', unit: 2300, qty: 1 },
-  { desc: 'Micro Tube', freq: 'Weekly', unit: 1234, qty: 1 },
-  { desc: 'Filter Cleaning', freq: 'Monthly', unit: 5555, qty: 1 },
-  { desc: 'Inspection Engineer (Including ESI & EPF)', freq: 'Monthly', unit: 41000, qty: 1 },
+
+  { desc: 'Lawn Care', freq: 'Weekly', unit: 7400, qty: 1 },
+  { desc: 'Plant Care', freq: 'Weekly', unit: 4350, qty: 1 },
+  { desc: 'Weed Control', freq: 'Weekly', unit: 5400, qty: 1 },
+  { desc: 'Pest and Disease Control', freq: 'Monthly', unit: 6570, qty: 1 },
+  { desc: 'Irrigation Maintenance', freq: 'Monthly', unit: 5430, qty: 1 },
+  { desc: 'Seasonal Cleanup', freq: 'Monthly', unit: 6200, qty: 1 },
+  { desc: 'Hedge Trimming', freq: 'Monthly', unit: 8700, qty: 1 },
+  { desc: 'Soil Enrichment and Fertilization', freq: 'Monthly', unit: 6750, qty: 1 },
+  { desc: 'Pathway and Patio Cleaning', freq: 'Monthly', unit: 12300, qty: 1 },
   { desc: 'Labor Charges (Including ESI & EPF)', freq: 'Monthly', unit: 21000, qty: 5 }
 ];
 
